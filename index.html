@@ -346,6 +346,7 @@ footer .lgpd-note{margin-top:14px;font-size:.72rem;color:rgba(255,255,255,.4);ma
 }
 </style>
 
+
 <style id="pin-css">
 .pin{position:relative;height:260vh;background:#140026;color:#fdf4ff}
 .pin-stick{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:3vw;padding:80px 6vw 40px}
@@ -412,8 +413,9 @@ footer .lgpd-note{margin-top:14px;font-size:.72rem;color:rgba(255,255,255,.4);ma
 
 <!-- seção 1: destaque -->
 
-<section class="pin" id="vitrine" style="padding:0"><div class="pin-stick"><div class="pin-stage"><div class="pin-glow"></div><img class="pin-img" src="img/prod34.webp" alt="Tank 1000W, vista 3/4 frontal, imagem ilustrativa" width="928" height="1152" loading="lazy"><img class="pin-img" src="img/profile.webp" alt="Tank 1000W, vista lateral, imagem ilustrativa" width="928" height="1152" loading="lazy"></div><div class="pin-copy"><div class="pin-step on"><small>Destaque · 1 de 2</small><h3>Tank 1000W</h3><p>Scooter elétrica de 1000W com baú traseiro e bagageiro. Recarrega na tomada, sem posto e sem gasolina.</p><a href="https://wa.me/5521951000156?text=Ol%C3%A1!%20Quero%20saber%20sobre%20a%20Tank%201000W." target="_blank" rel="noopener">Perguntar sobre a Tank 1000W</a></div><div class="pin-step"><small>Destaque · 2 de 2</small><h3>Feita para trabalhar</h3><p>Perfil baixo, banco longo e espaço de carga. Cores e condições: consulte a loja pelo WhatsApp.</p><a href="https://wa.me/5521951000156?text=Ol%C3%A1!%20Quero%20saber%20sobre%20a%20Tank%201000W." target="_blank" rel="noopener">Perguntar sobre a Tank 1000W</a></div></div><div class="pin-note">Imagens ilustrativas geradas por IA a partir de fotos publicadas pela loja.</div><div class="pin-bar"><i></i></div></div></section>
 <!-- seção 2: diferenciais -->
+
+<section class="pin" id="vitrine" style="padding:0"><div class="pin-stick"><div class="pin-stage"><div class="pin-glow"></div><img class="pin-img" src="img/prod34.webp" alt="Tank 1000W, vista 3/4 frontal, imagem ilustrativa" width="928" height="1152" loading="lazy"><img class="pin-img" src="img/profile.webp" alt="Tank 1000W, vista lateral, imagem ilustrativa" width="928" height="1152" loading="lazy"></div><div class="pin-copy"><div class="pin-step on"><small>Destaque · 1 de 2</small><h3>Tank 1000W</h3><p>Scooter elétrica de 1000W com baú traseiro e bagageiro. Recarrega na tomada, sem posto e sem gasolina.</p><a href="https://wa.me/5521951000156?text=Ol%C3%A1!%20Quero%20saber%20sobre%20a%20Tank%201000W." target="_blank" rel="noopener">Perguntar sobre a Tank 1000W</a></div><div class="pin-step"><small>Destaque · 2 de 2</small><h3>Feita para trabalhar</h3><p>Perfil baixo, banco longo e espaço de carga. Cores e condições: consulte a loja pelo WhatsApp.</p><a href="https://wa.me/5521951000156?text=Ol%C3%A1!%20Quero%20saber%20sobre%20a%20Tank%201000W." target="_blank" rel="noopener">Perguntar sobre a Tank 1000W</a></div></div><div class="pin-note">Imagens ilustrativas geradas por IA a partir de fotos publicadas pela loja.</div><div class="pin-bar"><i></i></div></div></section>
 <section class="benefits">
   <div class="sec-head reveal">
     <span class="tag">Por que elétrica</span>
@@ -544,13 +546,14 @@ try{
 }catch(e){ck.classList.add('show');document.getElementById('cookieOk').onclick=()=>ck.classList.remove('show');}
 </script>
 
+
 <script id="pin-js">
 (function(){var s=document.getElementById('vitrine');if(!s)return;var imgs=[].slice.call(s.querySelectorAll('.pin-img')),steps=[].slice.call(s.querySelectorAll('.pin-step')),bar=s.querySelector('.pin-bar i'),glow=s.querySelector('.pin-glow'),n=imgs.length;
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 function f(){var r=s.getBoundingClientRect(),tot=s.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,-r.top/tot)),x=p*n*0.9999,i=Math.floor(x),t=x-i;
 imgs.forEach(function(im,k){var o=0,tx=0,sc=1,ro=0;
-if(k===i){o=t<.8?1:1-(t-.8)/.2;tx=-t*18;sc=1+t*.06;ro=-t*7}
-else if(k===i+1&&t>.8){o=(t-.8)/.2;tx=(1-(t-.8)/.2)*40;sc=.94;ro=5}
+if(k===i){o=t<.8?1:1-(t-.8)/.2;tx=-t*5;sc=1+t*.06;ro=-t*7}
+else if(k===i+1&&t>.8){o=(t-.8)/.2;tx=(1-(t-.8)/.2)*22;sc=.94;ro=5}
 else if(k===i-1&&t<.2){o=1-t/.2;}
 im.style.opacity=o;im.style.transform='translateX('+tx+'%) scale('+sc+') rotate('+ro+'deg)'});
 steps.forEach(function(e,k){e.classList.toggle('on',k===Math.min(n-1,i))});
