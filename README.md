@@ -1,10 +1,6 @@
-# ImportX1 Motos — Demo (Próxima IA)
-
-Demo de prospecção para a loja ImportX1 Motos (@importx1motos), Rio de Janeiro.
-
-- Loja: motos/scooters elétricas, "Realizando sonhos desde 2022"
-- WhatsApp da loja: +55 21 95100-0156 (fonte: bio do Instagram)
-- Modelo em destaque: Tank 1000W (identificado nos posts da loja + confirmação visual por IA; conferir com a loja)
-- Imagens de produto: geradas por IA (Google Flow) com fundo na identidade visual da marca; ilustrativas
-- Fotos de clientes: publicadas pela própria loja no Instagram, usadas só na seção de prova social
-- Sem preços. noindex. Banner LGPD. Rodapé "Demo feita pela Próxima IA"
+# ImportX1 Motos (demo)
+Loja: @importx1motos, Bangu, Rio de Janeiro. WhatsApp 5521951000156 (bio do Instagram).
+Logo: refeita em alta resolução, sem fundo, a partir da logo do avatar do Instagram (avatar publicado só em 150 px).
+Modelos (todos postados pela loja): Tank 1000W, Raptor 1000W, Stake 1000W, X11 1000W, X15 1000W. Dados vêm das legendas da loja.
+Endereços (legendas da loja): Av. Ministro Ary Franco, 905 e Rua da Feira, 191, Bangu.
+Imagens: ilustrativas, geradas a partir das fotos reais da loja. Sem fotos de pessoas, sem preços.
