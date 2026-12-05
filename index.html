@@ -151,7 +151,7 @@ header{
 }
 @keyframes breathe{0%,100%{transform:scale(1);opacity:.8}50%{transform:scale(1.12);opacity:1}}
 .hero-art img{
-  width:min(34vw,470px);border-radius:28px;position:relative;
+  width:min(34vw,470px);height:auto;border-radius:28px;position:relative;
   box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(123,47,247,.35);
   animation:floatY 6s ease-in-out infinite;
 }
@@ -279,7 +279,7 @@ section{padding:90px 6vw;position:relative}
 /* ---------- footer ---------- */
 footer{
   border-top:1px solid rgba(255,255,255,.09);
-  padding:44px 6vw 34px;text-align:center;color:var(--muted);font-size:.85rem;
+  padding:44px 6vw 110px;text-align:center;color:var(--muted);font-size:.85rem;
 }
 footer .logo{justify-content:center;margin-bottom:14px}
 footer .demo-credit{
@@ -363,7 +363,7 @@ footer .lgpd-note{margin-top:14px;font-size:.72rem;color:rgba(255,255,255,.4);ma
 .pin-bar{position:absolute;left:6vw;right:6vw;bottom:26px;height:3px;background:#fdf4ff22;border-radius:3px}
 .pin-bar i{display:block;height:100%;width:0;background:#f51ca7;border-radius:3px}
 .pin-note{position:absolute;left:6vw;bottom:38px;font-size:.7rem;opacity:.6}
-@media(max-width:820px){.pin-stick{grid-template-columns:1fr;grid-template-rows:55% 45%;padding:70px 5vw 30px;gap:0}.pin-stage{height:100%}.pin-copy{min-height:0}.pin-step h3{font-size:1.8rem}.pin-note{display:none}}
+@media(max-width:820px){.pin-stick{grid-template-columns:1fr;grid-template-rows:46% 54%;padding:66px 5vw 88px;gap:0}.pin-bar{bottom:70px}.pin-step small{margin-bottom:8px}.pin-step h3{margin-bottom:8px}.pin-step p{margin-bottom:14px;font-size:.92rem;max-width:calc(100% - 56px)}.pin-step a{padding:11px 22px}.pin-stage{height:100%}.pin-copy{min-height:0}.pin-step h3{font-size:1.8rem}.pin-note{display:none}}
 @media(prefers-reduced-motion:reduce){.pin{height:auto}.pin-stick{position:static;height:auto;display:block}.pin-stage{height:auto;display:block}.pin-img{position:static;opacity:1;height:auto;width:100%;margin-bottom:16px}.pin-step{position:static;opacity:1;transform:none;margin-bottom:24px}.pin-bar{display:none}}
 </style>
 </head>
@@ -560,5 +560,5 @@ steps.forEach(function(e,k){e.classList.toggle('on',k===Math.min(n-1,i))});
 bar.style.width=(p*100)+'%';glow.style.transform='scale('+(.9+p*.3)+') translateX('+(Math.sin(p*6)*20)+'px)'}
 addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()})();
 </script>
-</body>
+<script>window.AI_TAG_SELECTORS=["img[src*='profile']", "img[src*='prod34']"]</script><script src="aitag.js"></script></body>
 </html>
