@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>ImportX1 Motos — Motos elétricas no RJ | Demo Próxima IA</title>
+<meta name="description" content="ImportX1 Motos: motos e scooters elétricas no Rio de Janeiro. Realizando sonhos desde 2022. Consulte disponibilidade pelo WhatsApp.">
+<link rel="canonical" href="https://proximaia-30.github.io/importx1-motos-demo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ImportX1 Motos — Motos elétricas no RJ">
+<meta property="og:description" content="Realizando sonhos desde 2022. Scooters elétricas no Rio de Janeiro. Consulte pelo WhatsApp.">
+<meta property="og:url" content="https://proximaia-30.github.io/importx1-motos-demo/">
+<meta property="og:image" content="https://proximaia-30.github.io/importx1-motos-demo/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23140026'/%3E%3Cpath d='M18 14l28 36M46 14L18 50' stroke='%23f51ca7' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "ImportX1 Motos",
+  "description": "Loja de motos e scooters elétricas no Rio de Janeiro. Realizando sonhos desde 2022.",
+  "url": "https://proximaia-30.github.io/importx1-motos-demo/",
+  "sameAs": ["https://www.instagram.com/importx1motos/"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+55-21-95100-0156",
+    "contactType": "sales",
+    "availableLanguage": "Portuguese"
+  },
+  "areaServed": "Rio de Janeiro"
+}
+</script>
+<style>
+:root{
+  --bg:#140026;
+  --bg2:#1e0038;
+  --pink:#f51ca7;
+  --pink-soft:#fc65c2;
+  --purple:#7b2ff7;
+  --purple-deep:#4e188a;
+  --blue:#3b60e5;
+  --ink:#fdf4ff;
+  --muted:#c9a8e0;
+  --card:rgba(255,255,255,.05);
+  --stroke:rgba(245,28,167,.25);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Segoe UI",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  overflow-x:hidden;
+  line-height:1.6;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+
+/* ---------- background aurora ---------- */
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;background:radial-gradient(ellipse at 50% -20%,#2b0450 0%,var(--bg) 60%)}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;animation:drift 18s ease-in-out infinite alternate}
+.b1{width:55vw;height:55vw;background:var(--purple-deep);top:-15%;left:-10%}
+.b2{width:45vw;height:45vw;background:#8a0f66;top:30%;right:-15%;animation-delay:-6s}
+.b3{width:40vw;height:40vw;background:#1a2f8a;bottom:-20%;left:20%;animation-delay:-12s}
+@keyframes drift{
+  from{transform:translate(0,0) scale(1)}
+  to{transform:translate(6vw,-4vh) scale(1.15)}
+}
+
+/* ---------- header ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 5vw;
+  background:linear-gradient(180deg,rgba(20,0,38,.9),rgba(20,0,38,0));
+  backdrop-filter:blur(6px);
+  animation:fadeDown .8s ease both;
+}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .x{
+  width:44px;height:44px;flex:none;border-radius:12px;
+  background:linear-gradient(135deg,var(--pink),var(--purple));
+  display:grid;place-items:center;
+  box-shadow:0 0 18px rgba(245,28,167,.55);
+}
+.logo .x svg{width:24px;height:24px}
+.logo .word{line-height:1.05}
+.logo .word b{font-size:1.05rem;letter-spacing:.12em;display:block}
+.logo .word span{font-size:.68rem;letter-spacing:.34em;color:var(--pink-soft)}
+.hdr-cta{
+  font-size:.85rem;font-weight:700;text-decoration:none;
+  padding:10px 18px;border-radius:999px;
+  border:1px solid var(--stroke);color:var(--ink);
+  background:rgba(245,28,167,.12);
+  transition:.25s;
+}
+.hdr-cta:hover{background:var(--pink);box-shadow:0 0 22px rgba(245,28,167,.6)}
+
+/* ---------- hero ---------- */
+.hero{
+  min-height:100svh;
+  display:grid;grid-template-columns:1.1fr .9fr;align-items:center;
+  gap:4vw;padding:110px 6vw 70px;position:relative;
+}
+.hero-copy .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--pink-soft);border:1px solid var(--stroke);border-radius:999px;
+  padding:7px 16px;margin-bottom:22px;
+  animation:slideUp .7s .15s ease both;
+}
+.hero h1{
+  font-size:clamp(2.5rem,6.2vw,4.6rem);line-height:1.02;font-weight:900;
+  letter-spacing:-.02em;
+  animation:slideUp .7s .3s ease both;
+}
+.hero h1 .neon{
+  background:linear-gradient(92deg,var(--pink) 10%,var(--pink-soft) 45%,var(--purple) 90%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 22px rgba(245,28,167,.45));
+}
+.hero p.sub{
+  margin:20px 0 30px;color:var(--muted);font-size:1.08rem;max-width:46ch;
+  animation:slideUp .7s .45s ease both;
+}
+@keyframes slideUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;animation:slideUp .7s .6s ease both}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  font-weight:800;text-decoration:none;font-size:1rem;
+  padding:15px 28px;border-radius:999px;transition:.25s;
+}
+.btn-wa{
+  background:linear-gradient(93deg,var(--pink),var(--purple));
+  color:#fff;box-shadow:0 8px 30px rgba(245,28,167,.4);
+  animation:pulseCta 2.6s ease-in-out infinite;
+}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 12px 38px rgba(245,28,167,.65)}
+@keyframes pulseCta{0%,100%{box-shadow:0 8px 30px rgba(245,28,167,.4)}50%{box-shadow:0 8px 44px rgba(245,28,167,.75)}}
+.btn-ghost{border:1px solid var(--stroke);color:var(--ink)}
+.btn-ghost:hover{background:rgba(255,255,255,.07)}
+.hero-art{position:relative;display:grid;place-items:center;animation:heroDrop 1s .2s cubic-bezier(.2,.8,.25,1) both}
+@keyframes heroDrop{from{opacity:0;transform:translateY(-60px) scale(.94)}to{opacity:1;transform:none}}
+.hero-art .ring{
+  position:absolute;width:min(34vw,470px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(245,28,167,.28),transparent 65%);
+  animation:breathe 5s ease-in-out infinite;
+}
+@keyframes breathe{0%,100%{transform:scale(1);opacity:.8}50%{transform:scale(1.12);opacity:1}}
+.hero-art img{
+  width:min(34vw,470px);border-radius:28px;position:relative;
+  box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(123,47,247,.35);
+  animation:floatY 6s ease-in-out infinite;
+}
+@keyframes floatY{0%,100%{transform:translateY(0) rotate(-.6deg)}50%{transform:translateY(-16px) rotate(.6deg)}}
+.hero-badge{
+  position:absolute;bottom:6%;left:4%;
+  background:rgba(20,0,38,.85);border:1px solid var(--stroke);
+  padding:10px 16px;border-radius:14px;font-size:.8rem;color:var(--muted);
+  backdrop-filter:blur(4px);
+  animation:slideUp .7s .8s ease both;
+}
+.hero-badge b{color:var(--pink-soft);display:block;font-size:.95rem}
+
+/* ---------- marquee ---------- */
+.marquee{
+  overflow:hidden;border-top:1px solid var(--stroke);border-bottom:1px solid var(--stroke);
+  background:rgba(245,28,167,.06);padding:13px 0;white-space:nowrap;
+}
+.marquee .track{display:inline-block;animation:scrollX 26s linear infinite}
+.marquee span{
+  font-weight:900;letter-spacing:.22em;text-transform:uppercase;font-size:.9rem;
+  margin:0 26px;color:var(--pink-soft);
+}
+.marquee span:nth-child(even){color:var(--muted)}
+@keyframes scrollX{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{padding:90px 6vw;position:relative}
+.sec-head{max-width:720px;margin-bottom:48px}
+.sec-head .tag{
+  font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--pink-soft);
+  display:block;margin-bottom:12px;
+}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.9rem);font-weight:900;letter-spacing:-.01em;line-height:1.1}
+.sec-head p{color:var(--muted);margin-top:14px}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.25,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- showcase (Tank) ---------- */
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
+.shots{position:relative;aspect-ratio:928/1152;width:100%;max-width:560px;margin:0 auto}
+.shots figure{
+  position:absolute;inset:0;margin:0;display:grid;place-items:center;
+  transition:opacity .9s ease,transform .9s ease;
+}
+.shots img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:26px;box-shadow:0 24px 70px rgba(0,0,0,.55),0 0 44px rgba(245,28,167,.25)}
+.shots figure.back{opacity:0;transform:scale(.94) rotate(1.5deg)}
+.shots figure.front{opacity:1;transform:none}
+.shots.swap figure.front{opacity:0;transform:scale(.94) rotate(-1.5deg)}
+.shots.swap figure.back{opacity:1;transform:none}
+.shot-dots{display:flex;gap:8px;position:absolute;bottom:-34px;left:50%;transform:translateX(-50%)}
+.shot-dots button{
+  width:34px;height:5px;border:none;border-radius:99px;cursor:pointer;
+  background:rgba(255,255,255,.18);transition:.3s;
+}
+.shot-dots button.on{background:var(--pink);box-shadow:0 0 10px rgba(245,28,167,.7)}
+.model-card h3{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:900}
+.model-card h3 em{
+  font-style:normal;background:linear-gradient(92deg,var(--pink),var(--purple));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.model-card .chip{
+  display:inline-block;margin:14px 0 20px;font-size:.8rem;letter-spacing:.08em;
+  border:1px solid var(--stroke);border-radius:999px;padding:8px 16px;color:var(--pink-soft);
+}
+.model-card ul{list-style:none;margin-bottom:26px}
+.model-card li{
+  padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.12);
+  display:flex;gap:12px;align-items:center;color:var(--muted);
+}
+.model-card li::before{
+  content:"";width:9px;height:9px;flex:none;border-radius:50%;
+  background:linear-gradient(135deg,var(--pink),var(--purple));
+  box-shadow:0 0 8px rgba(245,28,167,.8);
+}
+.illus{font-size:.75rem;color:rgba(255,255,255,.45);margin-top:16px;display:block}
+
+/* ---------- benefits ---------- */
+.benefits{background:linear-gradient(180deg,transparent,rgba(123,47,247,.07),transparent)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{
+  background:var(--card);border:1px solid rgba(255,255,255,.09);
+  border-radius:20px;padding:28px 22px;transition:.3s;
+}
+.card:hover{transform:translateY(-6px);border-color:var(--stroke);box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.card .ic{
+  width:48px;height:48px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px;
+  background:linear-gradient(135deg,rgba(245,28,167,.25),rgba(123,47,247,.25));
+  border:1px solid var(--stroke);
+}
+.card h3{font-size:1.05rem;margin-bottom:8px}
+.card p{font-size:.9rem;color:var(--muted)}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+
+/* ---------- customers ---------- */
+.masonry{columns:3;column-gap:16px}
+.masonry .ph{break-inside:avoid;margin-bottom:16px;position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+.masonry img{transition:transform .5s ease;width:100%}
+.masonry .ph:hover img{transform:scale(1.05)}
+.masonry .lbl{
+  position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;
+  font-size:.68rem;color:rgba(255,255,255,.85);
+  background:linear-gradient(180deg,transparent,rgba(10,0,20,.85));
+}
+.review-wrap{margin-top:34px;display:grid;place-items:center}
+.review-wrap figure{max-width:420px;border-radius:20px;overflow:hidden;border:1px solid var(--stroke);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.review-wrap figcaption{font-size:.72rem;color:var(--muted);padding:10px 14px;background:rgba(20,0,38,.8)}
+
+/* ---------- contact ---------- */
+.contact{
+  text-align:center;
+  background:
+    radial-gradient(ellipse at 50% 120%,rgba(245,28,167,.22),transparent 60%);
+}
+.contact .big-x{
+  font-size:clamp(4rem,14vw,9rem);font-weight:900;line-height:1;
+  background:linear-gradient(180deg,var(--pink),var(--purple-deep));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  opacity:.9;filter:drop-shadow(0 0 30px rgba(245,28,167,.35));
+}
+.contact h2{font-size:clamp(1.7rem,4vw,2.8rem);font-weight:900;margin:10px 0 14px}
+.contact p{color:var(--muted);max-width:52ch;margin:0 auto 30px}
+.contact .cta-row{justify-content:center;animation:none}
+
+/* ---------- footer ---------- */
+footer{
+  border-top:1px solid rgba(255,255,255,.09);
+  padding:44px 6vw 34px;text-align:center;color:var(--muted);font-size:.85rem;
+}
+footer .logo{justify-content:center;margin-bottom:14px}
+footer .demo-credit{
+  margin-top:16px;display:inline-block;
+  border:1px solid var(--stroke);border-radius:999px;padding:8px 20px;
+  color:var(--pink-soft);font-weight:700;letter-spacing:.06em;
+}
+footer .lgpd-note{margin-top:14px;font-size:.72rem;color:rgba(255,255,255,.4);max-width:60ch;margin-left:auto;margin-right:auto}
+
+/* ---------- WhatsApp float ---------- */
+.wa-float{
+  position:fixed;right:20px;bottom:20px;z-index:60;
+  width:58px;height:58px;border-radius:50%;
+  background:#25d366;display:grid;place-items:center;
+  box-shadow:0 10px 30px rgba(37,211,102,.45);
+  animation:floatY 4s ease-in-out infinite;
+  transition:.25s;
+}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+/* ---------- LGPD banner ---------- */
+.cookie{
+  position:fixed;left:16px;right:16px;bottom:16px;z-index:70;
+  max-width:640px;margin:0 auto;
+  background:rgba(24,0,44,.96);border:1px solid var(--stroke);
+  border-radius:16px;padding:16px 18px;
+  display:flex;gap:16px;align-items:center;flex-wrap:wrap;
+  box-shadow:0 20px 60px rgba(0,0,0,.6);
+  transform:translateY(140%);transition:transform .6s cubic-bezier(.2,.8,.25,1);
+}
+.cookie.show{transform:none}
+.cookie p{font-size:.78rem;color:var(--muted);flex:1;min-width:220px}
+.cookie button{
+  border:none;border-radius:999px;padding:10px 22px;font-weight:800;cursor:pointer;
+  background:linear-gradient(93deg,var(--pink),var(--purple));color:#fff;font-size:.85rem;
+}
+
+/* ---------- responsive ---------- */
+@media(max-width:980px){
+  .hero{grid-template-columns:1fr;text-align:center;padding-top:120px;gap:40px}
+  .hero-copy .kicker{margin-left:auto;margin-right:auto}
+  .hero p.sub{margin-left:auto;margin-right:auto}
+  .cta-row{justify-content:center}
+  .hero-art img,.hero-art .ring{width:min(78vw,420px)}
+  .showcase{grid-template-columns:1fr;gap:70px}
+  .grid4{grid-template-columns:1fr 1fr}
+  .masonry{columns:2}
+}
+@media(max-width:560px){
+  .grid4{grid-template-columns:1fr}
+  .masonry{columns:2;column-gap:10px}
+  .masonry .ph{margin-bottom:10px;border-radius:12px}
+  .masonry .lbl{font-size:.58rem;padding:18px 8px 8px}
+  header{padding:12px 4vw}
+  .hdr-cta{display:none}
+}
+
+/* ---------- reduced motion ---------- */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+</div>
+
+<header>
+  <a class="logo" href="#topo" aria-label="ImportX1 Motos">
+    <span class="x" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M4 3l16 18M20 3L4 21" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>
+    </span>
+    <span class="word"><b>IMPORT X1</b><span>MOTOS</span></span>
+  </a>
+  <a class="hdr-cta" href="https://wa.me/5521951000156?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20ImportX1%20e%20quero%20saber%20mais%20sobre%20as%20motos%20el%C3%A9tricas." target="_blank" rel="noopener">WhatsApp da loja</a>
+</header>
+
+<!-- abertura -->
+<div class="hero" id="topo">
+  <div class="hero-copy">
+    <span class="kicker">Motos elétricas · Rio de Janeiro</span>
+    <h1>Realizando <span class="neon">sonhos</span> sobre duas rodas desde 2022</h1>
+    <p class="sub">A ImportX1 Motos coloca você na sua scooter elétrica: sem gasolina, sem barulho e com atendimento direto pelo WhatsApp.</p>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/5521951000156?text=Ol%C3%A1!%20Quero%20consultar%20a%20disponibilidade%20das%20motos%20el%C3%A9tricas." target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.4 1.3z"/></svg>
+        Consultar disponibilidade
+      </a>
+      <a class="btn btn-ghost" href="#destaque">Ver a scooter em destaque</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="ring" aria-hidden="true"></div>
+    <img src="img/profile.webp" alt="Scooter elétrica branca da ImportX1 Motos, vista lateral — imagem ilustrativa" width="928" height="1152" fetchpriority="high">
+    <div class="hero-badge"><b>+1.450 posts</b> de entregas e clientes no Instagram</div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>ImportX1 Motos</span><span>Motos elétricas</span><span>Rio de Janeiro</span><span>Desde 2022</span><span>Zero gasolina</span>
+    <span>ImportX1 Motos</span><span>Motos elétricas</span><span>Rio de Janeiro</span><span>Desde 2022</span><span>Zero gasolina</span>
+  </div>
+</div>
+
+<!-- seção 1: destaque -->
+<section id="destaque">
+  <div class="sec-head reveal">
+    <span class="tag">Destaque da loja</span>
+    <h2>A scooter que sai da loja toda semana</h2>
+    <p>Modelo identificado nos posts da própria ImportX1. Consulte cores e disponibilidade direto com a loja.</p>
+  </div>
+  <div class="showcase">
+    <div class="shots reveal" id="shots">
+      <figure class="front"><img src="img/prod34.webp" alt="Scooter elétrica Tank 1000W branca, vista três quartos — imagem ilustrativa" width="928" height="1152" loading="lazy"></figure>
+      <figure class="back"><img src="img/profile.webp" alt="Scooter elétrica Tank 1000W branca, vista de perfil — imagem ilustrativa" width="928" height="1152" loading="lazy"></figure>
+      <div class="shot-dots" role="tablist" aria-label="Ângulos da scooter">
+        <button class="on" aria-label="Vista três quartos"></button>
+        <button aria-label="Vista de perfil"></button>
+      </div>
+    </div>
+    <div class="model-card reveal d1">
+      <h3>Tank <em>1000W</em></h3>
+      <span class="chip">Scooter elétrica urbana</span>
+      <ul>
+        <li>Motor elétrico de 1000W: força para o dia a dia na cidade</li>
+        <li>Baú traseiro e bagageiro: espaço de verdade para trabalhar</li>
+        <li>Recarrega em tomada comum, sem posto e sem gasolina</li>
+        <li>Cores e condições: consulte a loja pelo WhatsApp</li>
+      </ul>
+      <a class="btn btn-wa" href="https://wa.me/5521951000156?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Tank%201000W." target="_blank" rel="noopener">Perguntar sobre a Tank 1000W</a>
+      <span class="illus">Imagens ilustrativas geradas por IA a partir de fotos publicadas pela loja. Nome do modelo identificado com apoio de IA a partir dos posts da loja — confirme com a ImportX1.</span>
+    </div>
+  </div>
+</section>
+
+<!-- seção 2: diferenciais -->
+<section class="benefits">
+  <div class="sec-head reveal">
+    <span class="tag">Por que elétrica</span>
+    <h2>Troque o posto pela tomada</h2>
+  </div>
+  <div class="grid4">
+    <div class="card reveal">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fc65c2" stroke-width="2" stroke-linecap="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></div>
+      <h3>Zero gasolina</h3>
+      <p>Rodagem elétrica: o combustível vira energia da tomada de casa.</p>
+    </div>
+    <div class="card reveal d1">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fc65c2" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+      <h3>Pronta para a rotina</h3>
+      <p>Carrega de noite, roda o dia inteiro. Ideal para entregas e deslocamento diário.</p>
+    </div>
+    <div class="card reveal d2">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fc65c2" stroke-width="2" stroke-linecap="round"><path d="M3 14h4l3-8 4 16 3-8h4"/></svg></div>
+      <h3>Silenciosa</h3>
+      <p>Motor elétrico quase sem ruído: outra experiência de pilotagem na cidade.</p>
+    </div>
+    <div class="card reveal d3">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fc65c2" stroke-width="2" stroke-linecap="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></div>
+      <h3>Manutenção simples</h3>
+      <p>Menos peças móveis, menos desgaste, menos visita à oficina.</p>
+    </div>
+  </div>
+</section>
+
+<!-- seção 3: clientes -->
+<section>
+  <div class="sec-head reveal">
+    <span class="tag">Prova social</span>
+    <h2>Quem já realizou o sonho</h2>
+    <p>Entregas e clientes publicados pela própria ImportX1 Motos no Instagram.</p>
+  </div>
+  <div class="masonry reveal">
+    <div class="ph"><img src="img/c16.webp" alt="Clientes com a scooter branca entregue" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+    <div class="ph"><img src="img/c01.webp" alt="Cliente com a scooter preta entregue" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+    <div class="ph"><img src="img/c04.webp" alt="Família com a scooter entregue" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+    <div class="ph"><img src="img/c06.webp" alt="Casal com a scooter cinza entregue" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+    <div class="ph"><img src="img/c12.webp" alt="Clientes levando a scooter nova" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+    <div class="ph"><img src="img/c02.webp" alt="Cliente com a scooter nova na loja" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+    <div class="ph"><img src="img/c20.webp" alt="Cliente com duas motos elétricas na frente da loja" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+    <div class="ph"><img src="img/c22.webp" alt="Cliente rodando com a scooter vermelha" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+    <div class="ph"><img src="img/c23.webp" alt="Família com a scooter vermelha entregue" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+  </div>
+  <div class="review-wrap reveal">
+    <figure>
+      <img src="img/review.webp" alt="Avaliações de clientes da ImportX1 Motos publicadas pela loja" loading="lazy">
+      <figcaption>Publicação da loja no Instagram com avaliações reais de clientes</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- seção 4: contato -->
+<section class="contact">
+  <div class="big-x" aria-hidden="true">X1</div>
+  <h2 class="reveal">Fale direto com a loja</h2>
+  <p class="reveal d1">Disponibilidade, cores, formas de pagamento e retirada: o time da ImportX1 responde pelo WhatsApp.</p>
+  <div class="cta-row reveal d2">
+    <a class="btn btn-wa" href="https://wa.me/5521951000156?text=Ol%C3%A1!%20Quero%20falar%20com%20a%20ImportX1%20Motos." target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.4 1.3z"/></svg>
+      Chamar no WhatsApp
+    </a>
+    <a class="btn btn-ghost" href="https://www.instagram.com/importx1motos/" target="_blank" rel="noopener">@importx1motos no Instagram</a>
+  </div>
+</section>
+
+<footer>
+  <a class="logo" href="#topo" aria-label="ImportX1 Motos">
+    <span class="x" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M4 3l16 18M20 3L4 21" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>
+    </span>
+    <span class="word"><b>IMPORT X1</b><span>MOTOS</span></span>
+  </a>
+  <div>Página demonstrativa sem vínculo comercial. Nenhum preço é exibido; condições apenas com a loja.</div>
+  <span class="demo-credit">Demo feita pela Próxima IA</span>
+  <p class="lgpd-note">Esta página respeita a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Não coletamos dados pessoais nesta demonstração. Fotos de clientes foram publicadas pela própria loja em seu perfil público no Instagram.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5521951000156?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20ImportX1%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.4 1.3z"/></svg>
+</a>
+
+<div class="cookie" id="cookie" role="dialog" aria-label="Aviso de cookies">
+  <p>Nós usamos cookies para melhorar sua experiência. Ao continuar nesta página, você concorda com o uso de cookies, conforme a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).</p>
+  <button id="cookieOk" type="button">Aceitar</button>
+</div>
+
+<script>
+// reveal on scroll
+const io=new IntersectionObserver((es)=>{
+  es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// showcase crossfade (auto + dots)
+const shots=document.getElementById('shots');
+const dots=[...document.querySelectorAll('.shot-dots button')];
+let on=false,timer;
+function render(){
+  shots.classList.toggle('swap',on);
+  dots.forEach((d,i)=>d.classList.toggle('on',(i===1)===on));
+}
+function auto(){timer=setInterval(()=>{on=!on;render();},4200);}
+dots.forEach((d,i)=>d.addEventListener('click',()=>{clearInterval(timer);on=i===1;render();auto();}));
+auto();
+
+// gentle parallax on showcase images
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce){
+  addEventListener('scroll',()=>{
+    const r=shots.getBoundingClientRect();
+    const p=Math.min(1,Math.max(0,1-(r.top+ r.height/2)/innerHeight));
+    shots.style.transform=`translateY(${(p-.5)*-26}px)`;
+  },{passive:true});
+}
+
+// LGPD banner
+const ck=document.getElementById('cookie');
+try{
+  if(!localStorage.getItem('lgpd-ok-importx1')) setTimeout(()=>ck.classList.add('show'),1600);
+  document.getElementById('cookieOk').addEventListener('click',()=>{
+    localStorage.setItem('lgpd-ok-importx1','1');
+    ck.classList.remove('show');
+  });
+}catch(e){ck.classList.add('show');document.getElementById('cookieOk').onclick=()=>ck.classList.remove('show');}
+</script>
+</body>
+</html>
